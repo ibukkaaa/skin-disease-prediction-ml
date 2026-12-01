@@ -1,0 +1,7 @@
+Model,Accuracy,Precision,Recall,F1_Score
+Logistic Regression,0.45,0.557,0.45,0.442
+K-Nearest Neighbors,0.35,0.267,0.35,0.3
+Decision Tree Classifier,0.35,0.433,0.35,0.34
+Support Vector Machine (SVM),0.3,0.266,0.3,0.265
+Random Forest Classifier,0.25,0.157,0.25,0.193
+Naive Bayes,0.25,0.175,0.25,0.2
